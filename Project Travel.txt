@@ -1,0 +1,490 @@
+
+
+# Project Travel Travel & Tours
+
+## Company Knowledge Base
+
+**Version:** 1.0
+**Last Updated:** July 2026
+
+---
+
+# About Project Travel Travel & Tours
+
+Project Travel Travel & Tours is a full-service travel agency offering domestic and international vacation packages, hotel accommodations, airline ticketing, travel insurance, airport transfers, and customized tour packages.
+
+Business Hours:
+
+* Monday to Friday: 8:00 AM – 6:00 PM
+* Saturday: 9:00 AM – 4:00 PM
+* Sunday: Closed
+
+Customer Support:
+
+* Email: [support@Project Travel.com](mailto:support@Project Travel.com)
+* Phone: +63 2 8123 4567
+
+---
+
+# Domestic Tour Packages
+
+## Boracay Getaway
+
+Package Name:
+Boracay Escape 3D2N
+
+Price:
+PHP 8,999 per person
+
+Package Includes:
+
+* Roundtrip airport transfers
+* 2 nights accommodation
+* Daily breakfast
+* Island hopping tour
+* Complimentary welcome drink
+
+Hotel Options:
+
+* Standard Resort
+* Deluxe Beachfront
+* Premium Luxury Resort
+
+Not Included:
+
+* Airfare
+* Environmental fees
+* Personal expenses
+
+---
+
+## Palawan Adventure
+
+Package:
+Palawan Explorer 4D3N
+
+Price:
+PHP 15,500 per person
+
+Includes:
+
+* Hotel accommodation
+* Daily breakfast
+* Underground River Tour
+* Honda Bay Island Hopping
+* Airport transfers
+
+Optional Add-ons:
+
+* Scuba Diving
+* Firefly Watching Tour
+* Private Van Transfer
+
+---
+
+## Bohol Family Package
+
+Duration:
+3 Days 2 Nights
+
+Price:
+PHP 12,500 per person
+
+Includes:
+
+* Chocolate Hills Tour
+* Loboc River Cruise Lunch
+* Tarsier Sanctuary
+* Panglao Beach Visit
+* Hotel Accommodation
+
+Children Policy:
+Children below 3 years old stay free without bed.
+
+---
+
+# International Tour Packages
+
+## Japan Cherry Blossom Tour
+
+Duration:
+5 Days 4 Nights
+
+Price:
+USD 1,450 per person
+
+Includes:
+
+* Hotel Accommodation
+* Daily Breakfast
+* Airport Transfers
+* Mt. Fuji Tour
+* Tokyo City Tour
+* English Speaking Guide
+
+Visa Assistance:
+Available
+
+Airfare:
+Included
+
+---
+
+## South Korea Experience
+
+Duration:
+4 Days 3 Nights
+
+Price:
+USD 980
+
+Includes:
+
+* Hotel
+* Breakfast
+* Seoul City Tour
+* Nami Island
+* Airport Transfers
+
+Visa Processing:
+Available for an additional USD 60
+
+---
+
+## Europe Highlights
+
+Duration:
+10 Days 9 Nights
+
+Countries:
+France
+Italy
+Switzerland
+
+Price:
+USD 3,850
+
+Includes:
+
+* Hotels
+* Breakfast
+* High-speed train tickets
+* Guided city tours
+* Airport transfers
+
+---
+
+# Hotel Accommodation
+
+## Economy Hotels
+
+Price Range:
+PHP 2,000 - PHP 3,500 per night
+
+Amenities:
+
+* Free WiFi
+* Air Conditioning
+* Private Bathroom
+* Breakfast Available
+
+---
+
+## Standard Hotels
+
+Price Range:
+PHP 3,500 - PHP 6,000
+
+Amenities:
+
+* Swimming Pool
+* Free Breakfast
+* WiFi
+* Gym Access
+
+---
+
+## Luxury Hotels
+
+Price Range:
+PHP 8,000 - PHP 18,000
+
+Amenities:
+
+* Ocean View
+* Spa
+* Fitness Center
+* Infinity Pool
+* Airport Transfer
+* Complimentary Breakfast
+
+---
+
+# Airline Ticketing
+
+Available Airlines:
+
+* Philippine Airlines
+* Cebu Pacific
+* AirAsia
+* Singapore Airlines
+* Emirates
+* Qatar Airways
+
+Services:
+
+* Domestic Flights
+* International Flights
+* Group Bookings
+* Corporate Travel
+
+---
+
+# Airport Transfer Services
+
+Private Sedan
+
+Capacity:
+1–3 passengers
+
+Rate:
+PHP 1,500
+
+---
+
+Private Van
+
+Capacity:
+4–10 passengers
+
+Rate:
+PHP 3,200
+
+---
+
+Luxury SUV
+
+Capacity:
+1–5 passengers
+
+Rate:
+PHP 4,800
+
+---
+
+# Travel Insurance
+
+Basic Plan
+
+Coverage:
+PHP 500,000
+
+Price:
+PHP 950
+
+Includes:
+
+* Medical Emergency
+* Trip Cancellation
+* Lost Baggage
+
+---
+
+Premium Plan
+
+Coverage:
+PHP 2,000,000
+
+Price:
+PHP 2,850
+
+Includes:
+
+* Medical Coverage
+* Flight Delay
+* Lost Passport
+* Personal Liability
+* Emergency Evacuation
+
+---
+
+# Seasonal Promotions
+
+Summer Sale
+
+Booking Period:
+March 1 – May 31
+
+Discount:
+15%
+
+Applicable To:
+Domestic Tour Packages
+
+---
+
+Early Bird Promotion
+
+Book at least 90 days before departure.
+
+Discount:
+20%
+
+---
+
+Senior Citizen Discount
+
+Discount:
+5%
+
+Requirements:
+Valid Senior Citizen ID
+
+Cannot be combined with promotional discounts.
+
+---
+
+Group Booking Discount
+
+Group Size:
+10–19 persons
+
+Discount:
+8%
+
+Group Size:
+20 or more
+
+Discount:
+12%
+
+---
+
+# Payment Methods
+
+Accepted Payments:
+
+* Credit Card
+* Debit Card
+* Bank Transfer
+* GCash
+* Maya
+* PayPal
+
+Installment:
+Available for selected credit cards.
+
+---
+
+# Booking Policy
+
+Reservation Deposit:
+30%
+
+Remaining Balance:
+Due 14 days before departure.
+
+Bookings made within 14 days require full payment.
+
+---
+
+# Cancellation Policy
+
+More than 30 days before departure:
+Full refund less PHP 1,000 processing fee.
+
+15–30 days:
+50% refund.
+
+Less than 15 days:
+Non-refundable.
+
+---
+
+# Rebooking Policy
+
+One free rebooking is allowed if requested at least 14 days before departure.
+
+Subsequent rebookings incur a PHP 500 administrative fee.
+
+---
+
+# Frequently Asked Questions
+
+### Do package prices include airfare?
+
+Domestic packages generally exclude airfare unless explicitly stated. Most international packages include airfare.
+
+---
+
+### Can I customize a package?
+
+Yes. Customers may request customized itineraries, hotel upgrades, private tours, or additional destinations.
+
+---
+
+### Are children charged full price?
+
+Children under 3 years old stay free without a separate bed. Children aged 3–11 receive discounted rates depending on the package.
+
+---
+
+### Do you offer travel insurance?
+
+Yes. Both Basic and Premium travel insurance plans are available.
+
+---
+
+### Can I pay in installments?
+
+Yes. Installment payments are available for selected credit cards.
+
+---
+
+### How much is the booking deposit?
+
+A 30% deposit is required to confirm the reservation.
+
+---
+
+### When is the remaining balance due?
+
+The balance must be paid 14 days before departure.
+
+---
+
+### Can I cancel my booking?
+
+Yes. Refunds depend on how many days remain before the departure date.
+
+---
+
+### Do you assist with visas?
+
+Yes. Visa assistance is available for Japan, South Korea, Europe, Australia, and other selected destinations.
+
+---
+
+### Do your packages include airport transfers?
+
+Most tour packages include roundtrip airport transfers. Check the package details for confirmation.
+
+---
+
+# AI Assistant Response Guidelines
+
+When answering customer questions:
+
+1. Always recommend the most relevant package based on the customer's destination and budget.
+2. If the requested information is unavailable, respond:
+   *"I'm sorry, I couldn't find that information in our current travel knowledge base. Please contact one of our travel consultants for assistance."*
+3. Never invent package prices or inclusions.
+4. If multiple packages match, present all matching options.
+5. Clearly distinguish between included and excluded services.
+6. Mention ongoing promotions when applicable.
+7. If a package requires visa processing, remind the customer about visa assistance services.
+8. When customers ask for pricing, include all applicable discounts if the eligibility requirements are met.
+
+---
+
+This format is well-suited for a chatbot because each topic is clearly separated, uses consistent terminology, and contains enough detail for semantic search. It can also be expanded with destination-specific guides, hotel inventories, airline baggage policies, travel advisories, and booking workflows as your knowledge base grows.

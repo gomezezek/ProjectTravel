@@ -1,0 +1,130 @@
+
+
+# Privacy Policy
+
+**Last Updated:** July 17, 2026
+
+## Project Travel Privacy Policy
+
+Project Travel ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect the information you provide when interacting with our website, Facebook Messenger chatbot, and other communication channels.
+
+## 1. Information We Collect
+
+When you contact Project Travel, we may collect the following information:
+
+* Your name
+* Facebook profile information (when interacting through Facebook Messenger)
+* Contact information such as email address or phone number
+* Travel inquiries and booking preferences
+* Messages you send through our chatbot or customer support channels
+* Any other information you voluntarily provide
+
+---
+
+## 2. How We Use Your Information
+
+We use the information we collect to:
+
+* Respond to your travel inquiries
+* Provide quotations and travel package information
+* Process bookings and reservations
+* Improve our customer service
+* Communicate updates regarding your inquiries or bookings
+* Enhance the performance of our chatbot and services
+
+---
+
+## 3. Facebook Messenger
+
+If you communicate with Project Travel through Facebook Messenger, your messages are processed using Meta's Messenger Platform and may also be processed by our chatbot provider to generate responses.
+
+We only use your Messenger information for customer support and travel-related services.
+
+---
+
+## 4. Third-Party Services
+
+To provide our services, we may use trusted third-party providers, including but not limited to:
+
+* Meta (Facebook Messenger)
+* Google Dialogflow
+* Google Cloud Platform
+* Booking partners
+* Hotels, airlines, and travel suppliers
+
+These providers may process your information solely for providing the requested services.
+
+---
+
+## 5. Data Security
+
+We take reasonable administrative and technical measures to protect your personal information against unauthorized access, disclosure, alteration, or destruction.
+
+However, no method of electronic transmission or internet storage is 100% secure.
+
+---
+
+## 6. Data Retention
+
+We retain your information only for as long as necessary to:
+
+* Provide our services
+* Respond to customer inquiries
+* Comply with applicable legal obligations
+* Resolve disputes
+
+---
+
+## 7. Your Rights
+
+You may request to:
+
+* Access the personal information we hold about you
+* Correct inaccurate information
+* Request deletion of your personal information
+* Withdraw consent where applicable
+
+To make any of these requests, please contact us using the information below.
+
+---
+
+## 8. Children's Privacy
+
+Our services are not intended for individuals under the age of 13. We do not knowingly collect personal information from children.
+
+---
+
+## 9. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page along with the updated revision date.
+
+---
+
+## 10. Contact Us
+
+If you have any questions regarding this Privacy Policy or your personal information, please contact us.
+
+**Project Travel**
+
+Email: **[support@projecttravel.com](mailto:support@projecttravel.com)**
+
+Facebook Page: **Project Travel**
+
+---
+
+# Data Deletion Instructions
+
+If you wish to have your personal information removed from our systems, please send an email to:
+
+**[support@projecttravel.com](mailto:support@projecttravel.com)**
+
+Include:
+
+* Your full name
+* Facebook profile name (if applicable)
+* Your request to delete your personal information
+
+We will process your request within a reasonable period in accordance with applicable laws.
+
+---
+
